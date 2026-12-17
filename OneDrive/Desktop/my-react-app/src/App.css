@@ -1,28 +1,183 @@
+/* Reset dasar untuk semua link agar tidak bergaris bawah */
+
 * {
+  padding: 0;
+
+  margin: 0;
+
   box-sizing: border-box;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
 }
 
-body {
-  background-color: #e2e8f0;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+#root {
+  display: flex;
+
+  flex-direction: column;
+
+  min-height: 100vh;
 }
 
-.Kartu {
-  background-color: #ffffff;
-  padding: 24px;
-  width: 320px;
-  border: 2px solid grey;
-  margin: 40px auto;
+a {
+  text-decoration: none;
+
+  color: inherit;
 }
 
-.deskripsi {
-  margin-bottom: 16px;
-  color: #475569;
+.Header-body {
+  align-items: center;
+
+  background-color: #475569;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+  border-radius: 8px;
+
+  margin: 30px;
+
+  padding: 1.2rem 7%;
+
+  display: grid;
+
+  grid-template-columns: 1fr auto 1fr;
 }
 
-button {
-  border: none;
-  background-color: #2563eb;
-  padding: 10px 16px;
+/* Styling Logo */
+
+.logo {
+  justify-self: start;
+
+  font-size: 1.4rem;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  color: #f8fafc;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+/* Styling Menu Tengah */
+
+.nav-menu {
+  display: flex;
+
+  gap: 32px;
+}
+
+.nav-item {
+  font-weight: 500;
+
+  color: #cbd5e1;
+
+  transition: color 0.2s;
+}
+
+.nav-item:hover {
   color: #ffffff;
+}
+
+.nav-profile {
+  justify-self: end;
+  transition:
+    color 0,
+    0.2s;
+  color: #cbd5e1;
+  font-weight: 500;
+}
+
+.nav-profile:hover {
+  color: white;
+}
+
+/* Styling Hero Section (Konten Utama) */
+
+.main-body {
+  flex: 1;
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 40px;
+}
+
+.hero-section {
+  max-width: 650px;
+
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+
+  margin-bottom: 16px;
+
+  color: #0f172a;
+}
+
+.hero-desc {
+  padding: 16px 28px;
+
+  margin: 10px;
+
+  font-size: 1.1rem;
+
+  line-height: 1.6;
+
+  color: #475569;
+
+  margin-bottom: 28px;
+
+  margin: 20px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background-color: #2563eb;
+
+  color: white;
+
+  border-radius: 8px;
+
+  padding: 12px 28px;
+
+  font-weight: 600;
+
+  text-align: center;
+
+  width: fit-content;
+}
+
+.hero-btn:hover {
+  background-color: #1d4ed8;
+
+  color: white;
+}
+
+.projects-section {
+  margin: 15px;
+  padding: 12px 10px;
+}
+
+.footer {
+  padding: 20px;
+
+  text-align: center;
+
+  font-size: 0.9rem;
 }

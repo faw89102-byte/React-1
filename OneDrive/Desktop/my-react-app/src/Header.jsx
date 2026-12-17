@@ -2,10 +2,7 @@ import "./Header.css";
 function Header() {
   return (
     <>
-      <div className="DIV">
-        {" "}
-        <h1>-----------------------HEADER-----------------------</h1>
-      </div>
+      <div className="DIV"> </div>
     </>
   );
 }
